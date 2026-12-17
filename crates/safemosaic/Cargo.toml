@@ -1,0 +1,16 @@
+[package]
+name = "safemosaic"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+readme.workspace = true
+repository.workspace = true
+documentation = "https://docs.rs/safemosaic"
+description = "Anti-depix mosaic engine core with boundary-only background reconstruction and CSPRNG gibberish text"
+keywords = ["mosaic", "pixelate", "privacy", "anti-depix", "screenshot"]
+categories = ["multimedia::images", "graphics"]
+
+[dependencies]
+rand.workspace = true
+rand_chacha.workspace = true

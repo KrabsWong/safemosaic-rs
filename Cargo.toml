@@ -1,0 +1,19 @@
+[workspace]
+members = [
+    "crates/safemosaic",
+    "crates/safemosaic-cli",
+    "crates/safemosaic-ffi",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["KrabsWong"]
+readme = "README.md"
+repository = "https://github.com/KrabsWong/safemosaic-rs"
+
+[workspace.dependencies]
+rand = "0.8"
+rand_chacha = "0.3"

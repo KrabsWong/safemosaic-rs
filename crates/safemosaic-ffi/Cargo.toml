@@ -1,0 +1,16 @@
+[package]
+name = "safemosaic-ffi"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "C ABI bindings for the safemosaic anti-depix mosaic engine"
+publish = false
+
+[lib]
+name = "safemosaic_ffi"
+crate-type = ["cdylib", "staticlib", "rlib"]
+
+[dependencies]
+safemosaic = { version = "0.1.0", path = "../safemosaic" }

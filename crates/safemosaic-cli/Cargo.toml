@@ -1,0 +1,20 @@
+[package]
+name = "safemosaic-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+readme.workspace = true
+repository.workspace = true
+description = "Command-line interface and demo generator for safemosaic"
+keywords = ["mosaic", "pixelate", "privacy", "anti-depix", "cli"]
+categories = ["command-line-utilities", "multimedia::images"]
+
+[[bin]]
+name = "safemosaic"
+path = "src/main.rs"
+
+[dependencies]
+safemosaic = { version = "0.1.0", path = "../safemosaic" }
+clap = { version = "4", features = ["derive"] }
+image = "0.25"
