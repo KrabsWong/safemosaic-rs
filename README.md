@@ -2,6 +2,20 @@
 
 `safemosaic` is a pure-Rust **anti-depix mosaic engine** built for screenshot tools, privacy redaction, and image anonymization. Instead of pixelating the original text directly, it **completely erases the selected region, synthesizes visually plausible meaningless gibberish text, and then applies a traditional block mosaic** — eliminating the information needed for Depix or AI de-pixelation attacks while preserving a natural mosaic appearance.
 
+## Visual Demo
+
+### Three-Stage Pipeline (Original → Meaningless Replacement → Final Anti-Depix Mosaic)
+
+| 1. Original | 2. Replaced Gibberish (Pre-Mosaic) | 3. Final Anti-Depix Mosaic |
+| :---: | :---: | :---: |
+| ![Original](https://raw.githubusercontent.com/KrabsWong/safemosaic-rs/main/docs/assets/original.png) | ![Replaced Gibberish](https://raw.githubusercontent.com/KrabsWong/safemosaic-rs/main/docs/assets/replaced_text.png) | ![Anti-Depix Mosaic](https://raw.githubusercontent.com/KrabsWong/safemosaic-rs/main/docs/assets/antidepix_mosaic.png) |
+
+### Full 2×2 Comparison
+
+Top-Left: **Original** · Top-Right: **Replaced Gibberish** · Bottom-Left: **Traditional Mosaic** · Bottom-Right: **Anti-Depix Mosaic** (including light UI cards, dark terminal colored text, and a freehand brush stroke on Recovery Phrase):
+
+![2x2 Comparison](https://raw.githubusercontent.com/KrabsWong/safemosaic-rs/main/docs/assets/compare_2x2.png)
+
 ## Features
 
 - **Information-Theoretic Anti-Depix Redaction**: Reconstructs the background strictly from outer boundary pixels (zero original interior pixels retained), renders CSPRNG-generated meaningless text, and applies a classic block mosaic on top.
